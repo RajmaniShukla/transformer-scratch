@@ -1,0 +1,16 @@
+# Core - PyTorch only (no high-level ML libraries)
+torch>=2.0.0
+
+# Utilities (minimal)
+numpy>=1.24.0
+tqdm>=4.66.0
+
+# Testing
+pytest>=8.0.0
+pytest-benchmark>=4.0.0
+
+# Profiling
+memory-profiler>=0.61.0
+
+# Optional: Visualization for benchmarks
+matplotlib>=3.8.0
